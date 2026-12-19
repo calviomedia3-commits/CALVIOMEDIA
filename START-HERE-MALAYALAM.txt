@@ -1,0 +1,74 @@
+CALVIO WEBSITE — തുടങ്ങാനുള്ള ഗൈഡ്
+=================================
+
+1) MacBook-ൽ Website തുറക്കാൻ
+------------------------------
+- CALVIO-Final-Website.zip Download ചെയ്യുക.
+- ZIP-ൽ Double-click ചെയ്ത് Extract ചെയ്യുക.
+- Extract ചെയ്ത calvio-final-website Folder തുറക്കുക.
+- index.html Double-click ചെയ്യുക. Safari/Chrome-ൽ Website Preview തുറക്കും.
+- index.html, portfolio-data.js, thank-you.html, assets Folder എന്നിവ ഒരുമിച്ച് തന്നെ സൂക്ഷിക്കുക.
+
+2) YouTube / Behance Links ചേർക്കാൻ
+------------------------------------
+- portfolio-data.js Text Editor-ൽ തുറക്കുക (Visual Studio Code ഉപയോഗിക്കുന്നത് സൗകര്യപ്രദം).
+- videos എന്ന ഭാഗത്ത് YouTube links ചേർക്കുക.
+- photoGrading എന്ന ഭാഗത്ത് Behance Photo Grading project links ചേർക്കുക.
+- albumDesign എന്ന ഭാഗത്ത് Behance Album Design project links ചേർക്കുക.
+- Save ചെയ്ത ശേഷം മുഴുവൻ Folder വീണ്ടും Netlify-ൽ upload ചെയ്യുക.
+- യഥാർത്ഥ Portfolio Links ഇപ്പോൾ നൽകിയിട്ടില്ലാത്തതിനാൽ Gallery-യിൽ അവ ചേർത്തിട്ടില്ല.
+
+3) Website Internet-ൽ Publish ചെയ്യാൻ — Netlify
+-------------------------------------------------
+- https://app.netlify.com/ തുറന്ന് സ്വന്തം email ഉപയോഗിച്ച് Account ഉണ്ടാക്കുക.
+- https://app.netlify.com/drop തുറക്കുക.
+- Extract ചെയ്ത calvio-final-website Folder മുഴുവനായി Drag & Drop ചെയ്യുക.
+- Netlify ഒരു താൽക്കാലിക *.netlify.app Website Link നൽകും.
+- ആ Link ഉപയോഗിച്ച് Website മറ്റുള്ളവർക്ക് കാണിക്കാം.
+
+4) Contact Form പ്രവർത്തിപ്പിക്കാൻ
+---------------------------------
+- Netlify Site Dashboard തുറക്കുക.
+- Forms ഭാഗത്ത് പോയി Enable form detection അമർത്തുക.
+- Site വീണ്ടും deploy ചെയ്യുക (ആവശ്യമെങ്കിൽ).
+- calvio-enquiry എന്ന Form കണ്ടെത്തിയിട്ടുണ്ടോ എന്ന് പരിശോധിക്കുക.
+- ഒരു Test Enquiry അയച്ച് Forms Dashboard-ൽ ലഭിക്കുന്നുണ്ടോ ഉറപ്പാക്കുക.
+- Email അറിയിപ്പ് വേണമെങ്കിൽ Netlify Dashboard-ൽ Form submission notification ചേർക്കുക.
+- ഇത് custom backend/database അല്ല; Netlify-യുടെ hosted form feature ആണ്.
+
+5) Domain വാങ്ങാൻ
+------------------
+- GoDaddy India: https://www.godaddy.com/en-in/domains
+- Hostinger India: https://www.hostinger.com/in/domain-name-search
+- Search box-ൽ calvio.com എന്ന് നൽകി Availability പരിശോധിക്കുക.
+- അത് ലഭ്യമല്ലെങ്കിൽ മറ്റൊരു domain option നോക്കുക.
+- Checkout ചെയ്യുന്നതിന് മുമ്പ് First-year price മാത്രം നോക്കരുത്: എത്ര വർഷത്തേക്ക് വാങ്ങണം,
+  Renewal price, GST/Tax, optional add-ons എന്നിവ മുഴുവൻ പരിശോധിക്കുക.
+- Domain സ്വന്തം email/phone ഉള്ള സ്വന്തം Account-ൽ വാങ്ങുക; 2-step verification ഓൺ ചെയ്യുക.
+- Hosting plan അല്ലെങ്കിൽ അധിക services ആവശ്യമില്ലെങ്കിൽ വാങ്ങേണ്ടതില്ല. Netlify-ൽ static site Free plan ഉപയോഗിച്ച് തുടക്കമിടാം.
+
+പ്രധാന മുന്നറിയിപ്പ്:
+-------------------
+2026 ഡിസംബർ 18-ന് നടത്തിയ web check-ൽ calvio.in എന്ന പേരിൽ മറ്റൊരു സജീവ creator-tool website കണ്ടെത്തി.
+അതിനാൽ calvio.in ലഭ്യമല്ല. CALVIO എന്ന പേര് ഒരേ/സമീപമുള്ള മേഖലയിൽ ഉപയോഗിക്കുന്നുണ്ടോ എന്ന് കൂടി
+പരിശോധിക്കാതെ domain/branding-ൽ വലിയ ചെലവ് ചെയ്യരുത്. India-യിലെ ഔദ്യോഗിക IP India
+Trademark Search ഉപയോഗിച്ച് CALVIO എന്ന വാക്ക്, അതിന്റെ സമാന ഉച്ചാരണമുള്ള പേരുകൾ, ബന്ധപ്പെട്ട
+business/service classes എന്നിവ പരിശോധിക്കുക: https://tmrsearch.ipindia.gov.in/tmrpublicsearch/
+ഇത് നിയമപരമായ clearance അല്ല; സംശയം ഉണ്ടെങ്കിൽ trademark professional-ന്റെ സഹായം തേടുക.
+calvio.com ലഭ്യമാണോ എന്നത് ഈ package തയ്യാറാക്കുമ്പോൾ സ്ഥിരീകരിച്ചിട്ടില്ല; Registrar checkout ആണ് അന്തിമം.
+
+ഇപ്പോൾ Website-ൽ ഉള്ളത്:
+-----------------------
+- CALVIO logo Header + Footer-ൽ ചേർത്തിട്ടുണ്ട്.
+- Video Editing-ന്റെ ആറ് main categories മാത്രം.
+- Photo Grading, Album Design sections.
+- YouTube Video / Behance Project Portfolio tabs.
+- Mobile responsive layout.
+- Netlify Forms-നുള്ള Contact Form markup.
+
+ഇനിയും ഇല്ലാത്തത്:
+-----------------
+- Custom Admin Login / Forgot Password.
+- Custom Backend / Database.
+- Portfolio links ഇതുവരെ ചേർത്തിട്ടില്ല.
+- Website ഇതുവരെ പൊതുവായി Online publish ചെയ്തിട്ടില്ല.
